@@ -1,4 +1,4 @@
-# Detekcija feromagnetnih čestica
+# Detekcija feromagnetnih čestica na mikroskopskim slikama
 
 Klasična obrada slike (Python + OpenCV/NumPy, bez mašinskog učenja) koja za
 svaku sliku detektuje čestice i upisuje jedan CSV sa kolonama
